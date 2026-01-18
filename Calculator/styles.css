@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #1b2735, #090a0f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Calculator Container */
+.calculator {
+  width: 340px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(78, 204, 163, 0.4);
+}
+
+/* Display */
+.display input {
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  border-radius: 12px;
+  color: #4ECCA3;
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 10px;
+  outline: none;
+  box-shadow: inset 0 0 10px rgba(78, 204, 163, 0.5);
+}
+
+/* Buttons Grid */
+.buttons {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* Common Button Style */
+button {
+  height: 60px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: white;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+  transition: 0.25s;
+}
+
+/* Hover & Active Effects */
+button:hover {
+  background: rgba(78, 204, 163, 0.4);
+  box-shadow: 0 0 15px #4ECCA3;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operator Buttons */
+.operator {
+  color: #4ECCA3;
+  font-weight: bold;
+}
+
+/* Equal Button */
+.equal {
+  background: #4ECCA3;
+  color: #0b1c1c;
+  font-weight: bold;
+  box-shadow: 0 0 20px rgba(78, 204, 163, 0.8);
+}
+
+.equal:hover {
+  background: #39b58a;
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+}
